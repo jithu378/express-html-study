@@ -9,8 +9,10 @@ const path = require("path")
 //     res.send("Welcome to about page");
 // })
 
+app.use(express.static("public"))
 
 app.get("/" || "/home",(req,res) => {
+    // sendFile is used to read file 
     res.sendFile(path.join(__dirname,"views","home.html"));
 });
 app.get("/about",(req,res) => {
