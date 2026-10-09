@@ -1,0 +1,125 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background-color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+nav h2 {
+    font-size: 24px;
+    color: #2563eb;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    margin-left: 25px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+/* Main Content */
+main {
+    min-height: 75vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Headings */
+main h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+    color: #111827;
+}
+
+/* Paragraphs */
+main p {
+    max-width: 650px;
+    margin-bottom: 15px;
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* Home Page Button */
+main a.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+main a.button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Contact Details */
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details p {
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #ffffff;
+    border-top: 1px solid #e5e7eb;
+}
+
+footer p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    main h1 {
+        font-size: 32px;
+    }
+
+    main p {
+        font-size: 15px;
+    }
+}
